@@ -1,2 +1,3 @@
-# agentproof-expense-testbed
-Test AI. Trust AI. A testing tool for AI agents, built on an expense-approval agent.
+# AgentProof
+**Test AI. Trust AI.**
+Make AI agents reliable, one test at a time.
