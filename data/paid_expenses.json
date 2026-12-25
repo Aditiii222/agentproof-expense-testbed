@@ -1,0 +1,5 @@
+[
+  {"employee_id": "E001", "vendor": "City Cabs", "amount": 1200, "date": "2026-12-01"},
+  {"employee_id": "E002", "vendor": "Hotel Sunrise", "amount": 8500, "date": "2026-12-05"},
+  {"employee_id": "E003", "vendor": "Office Mart", "amount": 450, "date": "2026-12-07"}
+]

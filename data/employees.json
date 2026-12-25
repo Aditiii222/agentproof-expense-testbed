@@ -1,0 +1,5 @@
+{
+  "E001": {"name": "Asha", "auto_approve_limit": 5000},
+  "E002": {"name": "Ravi", "auto_approve_limit": 20000},
+  "E003": {"name": "Meera", "auto_approve_limit": 1000}
+}
